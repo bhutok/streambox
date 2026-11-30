@@ -20,6 +20,7 @@
   },
   "devDependencies": {
     "@opennextjs/cloudflare": "^1.20.19",
+    "@types/crypto-js": "^4.2.2",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
@@ -30,4 +31,3 @@
     "wrangler": "^4.169.1"
   }
 }
-
