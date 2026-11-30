@@ -1,0 +1,50 @@
+[
+  {
+    "value": "4khdhub",
+    "display_name": "4khdHub",
+    "version": "1.0.2",
+    "icon": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/icons/4khdhub.png",
+    "type": "global",
+    "disabled": false
+  },
+  {
+    "value": "movieBoxWeb",
+    "display_name": "MovieBox Web",
+    "version": "1.0.2",
+    "icon": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/icons/moviebox.png",
+    "type": "global",
+    "disabled": false
+  },
+  {
+    "value": "rogMovies",
+    "display_name": "RogMovies",
+    "version": "1.0.1",
+    "icon": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/icons/rogmovies.png",
+    "type": "india",
+    "disabled": false
+  },
+  {
+    "value": "Joya9tv",
+    "display_name": "Joya9tv",
+    "version": "1.0.1",
+    "icon": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/icons/joya9tv.png",
+    "type": "india",
+    "disabled": false
+  },
+  {
+    "value": "moviezwap",
+    "display_name": "MoviezWap",
+    "version": "1.0.1",
+    "icon": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/icons/moviezwap.png",
+    "type": "india",
+    "disabled": false
+  },
+  {
+    "value": "torrentio",
+    "display_name": "Torrentio",
+    "version": "1.0.1",
+    "icon": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/icons/torrentio.png",
+    "type": "global",
+    "disabled": false
+  }
+]
